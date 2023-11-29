@@ -1,0 +1,1 @@
+To download, go to the repository homepage. Right click --> save link as --> choose your location of download. 
